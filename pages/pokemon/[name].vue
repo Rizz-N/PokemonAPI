@@ -98,7 +98,7 @@ const getTypeColor = (type) => {
 
       <!-- Footer -->
       <NuxtLink to="/" class="back-btn">
-        ← Back
+        Back
       </NuxtLink>
     </div>
   </div>
@@ -111,6 +111,7 @@ const getTypeColor = (type) => {
   box-sizing: border-box;
   text-decoration: none;
   list-style: none;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .detail-container {

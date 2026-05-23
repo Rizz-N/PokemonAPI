@@ -34,6 +34,7 @@ const prevPage = () => {
 <template>
   <div class="container">
     <div class="card">
+      <p>Learn API - Programing II tasks - Muhammad Alfarizi Ishaq </p>
       <h1 class="title">Pokemon List</h1>
 
       <!-- Loading -->
@@ -106,6 +107,9 @@ const prevPage = () => {
 </template>
 
 <style scoped>
+*{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
 .container {
   min-height: 100vh;
   display: flex;
